@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>돼끼 (Dwaekki) — 파스텔 메모장</title>
+<meta name="description" content="돼끼는 윈도우용 파스텔 메모장입니다. 어디든 글쓰기, 마인드맵, 이미지·움짤, 실시간 일정보기, 구글 드라이브·캘린더 연동.">
+<link rel="icon" href="assets/logo-120.png">
+<link rel="stylesheet" href="style.css">
+<!-- 구글 서치 콘솔 소유 확인 태그를 받으면 여기에 넣습니다 -->
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <img src="assets/logo-120.png" alt="돼끼 로고">
+    <span class="name">돼끼</span>
+    <nav><a href="#features">기능</a><a href="#google">구글 연동</a><a href="privacy.html">개인정보처리방침</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <img class="logo" src="assets/logo.png" alt="돼끼 토끼 아이콘">
+    <h1>돼끼</h1>
+    <p>아이디어와 일정을 한곳에 — 윈도우용 파스텔 메모장</p>
+    <p style="font-size:14px;margin-top:6px">Dwaekki is a pastel note-taking and schedule app for Windows.</p>
+    <div class="badges"><span>Windows 10 · 11</span><span>무료</span><span>메모는 내 PC에 저장</span></div>
+  </div>
+
+  <section id="features">
+    <h2>무엇을 할 수 있나요?</h2>
+    <div class="grid">
+      <div class="card"><div class="em">✏️</div><h3>어디든 글쓰기</h3><p>무한 캔버스 어디든 우클릭해서 글을 쓰고, 굵게·형광펜·글꼴·체크리스트로 꾸밀 수 있어요.</p></div>
+      <div class="card"><div class="em">🧠</div><h3>마인드맵</h3><p>Tab 한 번으로 가지를 뻗고, 가지마다 파스텔 색이 들어가요.</p></div>
+      <div class="card"><div class="em">🖼️</div><h3>이미지·움짤</h3><p>끌어다 놓거나 Ctrl+V로 사진과 움짤을 넣고, 모서리로 크기를 바꿔요.</p></div>
+      <div class="card"><div class="em">⏰</div><h3>실시간 일정보기</h3><p>다가올 일정이 1분마다 현재시간 선으로 올라와서 약속이 다가오는 게 느껴져요. 작은 창으로 띄워 항상 위에 둘 수 있어요.</p></div>
+      <div class="card"><div class="em">📅</div><h3>달력</h3><p>월간 달력에서 날짜별 일정을 보고, 색 라벨로 구분해요.</p></div>
+      <div class="card"><div class="em">🎨</div><h3>파스텔 테마</h3><p>테마색, 상단바 그라데이션, 색 라벨을 직접 고를 수 있어요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>화면</h2>
+    <div class="shots">
+      <figure style="margin:0"><img src="assets/shot-main.png" alt="돼끼 메모장과 실시간 일정 패널 화면"><figcaption>메모장 + 실시간 일정 패널</figcaption></figure>
+      <figure style="margin:0"><img src="assets/shot-mini.png" alt="따로 띄운 작은 일정 창"><figcaption>작은 일정 창 (항상 위)</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="google">
+    <h2>구글 연동 (선택)</h2>
+    <div class="google">
+      <p style="margin-top:0">돼끼는 구글 계정 없이도 모든 기능을 쓸 수 있어요. 원하는 사람만 설정에서 구글 계정을 연결하면, 아래 기능을 쓸 수 있어요. 돼끼는 받은 정보를 <b>사용자 본인의 구글 계정으로만</b> 주고받고, 개발자나 다른 곳으로 보내지 않아요.</p>
+      <table>
+        <tr><th>구글 드라이브 백업·동기화</th><td>메모·사진·설정·일정을 내 구글 드라이브의 <b>앱 전용 숨김 폴더</b>에 백업하고, 다른 PC와 같은 메모를 써요. <code>drive.appdata</code></td></tr>
+        <tr><th>구글 문서로 내보내기</th><td>메모 하나를 구글 문서로 만들어 공유하기 쉽게 해요. 돼끼가 만든 문서에만 접근해요. <code>drive.file</code></td></tr>
+        <tr><th>구글 캘린더 연결</th><td>돼끼 일정과 내 기본 캘린더의 일정을 서로 맞춰요. 휴대폰 구글 캘린더에 넣은 약속이 돼끼 실시간 일정보기에 올라오고, 돼끼에서 넣은 일정이 휴대폰에도 보여요. <code>calendar.events</code></td></tr>
+        <tr><th>계정 표시</th><td>어느 계정이 연결됐는지 설정 화면에 이메일을 보여 줘요. <code>openid</code> <code>email</code></td></tr>
+      </table>
+      <p style="margin-bottom:0">자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 봐 주세요.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="privacy.html">개인정보처리방침 (Privacy Policy)</a>
+    <a href="mailto:si008937@gmail.com">문의: si008937@gmail.com</a>
+    <div style="margin-top:8px">© 2026 돼끼 (Dwaekki)</div>
+  </div>
+</footer>
+</body>
+</html>
