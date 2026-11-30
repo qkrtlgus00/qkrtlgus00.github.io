@@ -25,6 +25,7 @@
     <p>아이디어와 일정을 한곳에 — 윈도우용 파스텔 메모장</p>
     <p style="font-size:14px;margin-top:6px">Dwaekki is a pastel note-taking and schedule app for Windows.</p>
     <div class="badges"><span>Windows 10 · 11</span><span>무료</span><span>메모는 내 PC에 저장</span></div>
+    <p style="margin-top:18px"><a class="dl" href="https://github.com/qkrtlgus00/dwaekki/releases/latest">⬇ 돼끼 내려받기 (Download for Windows)</a></p>
   </div>
 
   <section id="features">
@@ -58,6 +59,31 @@
         <tr><th>계정 표시</th><td>어느 계정이 연결됐는지 설정 화면에 이메일을 보여 줘요. <code>openid</code> <code>email</code></td></tr>
       </table>
       <p style="margin-bottom:0">자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 봐 주세요.</p>
+    </div>
+  </section>
+
+  <section id="download">
+    <h2>내려받기</h2>
+    <div class="google">
+      <ol style="margin-top:0">
+        <li><a href="https://github.com/qkrtlgus00/dwaekki/releases/latest">GitHub 릴리스 페이지</a>에서 <code>Dwaekki-Setup-버전.exe</code>를 내려받아 실행해요.</li>
+        <li>처음 실행할 때 "Windows의 PC 보호" 창이 뜨면 <b>추가 정보 → 실행</b>을 눌러요. (서명 인증서가 없는 개인 앱이라 뜨는 안내예요.)</li>
+        <li>설치하면 바탕화면과 시작 메뉴에 <b>돼끼</b> 아이콘이 생겨요. 새 버전이 나오면 돼끼가 알아서 받아 두고, 다시 시작할 때 설치돼요.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="test" lang="en">
+    <h2>How to test (for reviewers)</h2>
+    <div class="google">
+      <p style="margin-top:0">Dwaekki is a free Windows 10/11 desktop app. No account, phone number or payment is needed — testers sign in with their own Google account in the browser.</p>
+      <ol>
+        <li>Download <code>Dwaekki-Setup-x.y.z.exe</code> from the <a href="https://github.com/qkrtlgus00/dwaekki/releases/latest">latest release</a> and install it (if SmartScreen appears: More info → Run anyway).</li>
+        <li>Open Dwaekki → click the gear icon (Settings, bottom-left) → <b>구글 연동 (Google)</b> → <b>구글 계정 연결하기 (Connect Google account)</b>. Sign in and allow access in the browser (<code>drive.appdata</code>, <code>drive.file</code>). The bottom-left status then shows "☁ 구글 드라이브 · 방금 동기화" (synced to the hidden app-data folder).</li>
+        <li><code>drive.file</code>: write some text in a note, click the export button (⬇) in the top bar → <b>구글 문서로 내보내기 (Export to Google Docs)</b>. The new Google Doc opens in the browser.</li>
+        <li><code>calendar.events</code>: Settings → <b>📅 구글 캘린더 연결하기 (Connect Google Calendar)</b> and allow access. Open the schedule panel (calendar icon in the top bar) → <b>＋ 일정 (Add event)</b> and save; the event appears in Google Calendar. Edit it or right-click → <b>일정 지우기 (Delete)</b>; the change is reflected in Google Calendar. Events added in Google Calendar appear in Dwaekki after sync (☁ button).</li>
+        <li>Disconnect any time: Settings → 구글 연동 → <b>연결 끊기 (Disconnect)</b>.</li>
+      </ol>
     </div>
   </section>
 </main>

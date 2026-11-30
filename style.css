@@ -42,3 +42,6 @@ footer a{margin-right:14px}
 .lang a{font-size:13px;padding:3px 12px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--ink);background:#fff}
 hr.sep{border:none;border-top:2px dashed var(--line);margin:44px 0}
 @media (max-width:720px){.shots{grid-template-columns:1fr}.hero h1{font-size:32px}.doc{padding:22px}}
+.dl{display:inline-block;padding:12px 22px;border-radius:999px;background:#F6C9DA;color:#2C2C2A;font-weight:700;text-decoration:none;border:1px solid #E7A9C1}
+.dl:hover{background:#F2B6CD}
+#test code,#download code{font-size:13px}
